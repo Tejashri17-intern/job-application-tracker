@@ -82,13 +82,15 @@ Open the local frontend URL displayed in the terminal.
 
 ## 7. Application Screenshots
 
-### Login Page
+![Screenshot 1](img1.jpg)
 
-![JobTrack Login](screenshots/login.png)
+![Screenshot 2](img2.jpg)
 
-### Dashboard
+![Screenshot 3](img3.jpg)
 
-![JobTrack Dashboard](screenshots/dashboard.png)
+![Screenshot 4](img4.jpg)
+
+![Screenshot 5](img5.jpg)
 
 ## 8. AI Development Experience – Code0
 
