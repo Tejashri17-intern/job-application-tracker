@@ -80,18 +80,17 @@ Start the frontend using the development script defined in the client package.js
 
 Open the local frontend URL displayed in the terminal.
 
-## 7. Application Screenshots
+## Application Screenshots
 
-![Screenshot 1](img1.jpg)
+![Screenshot 1](server/img1.jpg)
 
-![Screenshot 2](img2.jpg)
+![Screenshot 2](server/img2.jpg)
 
-![Screenshot 3](img3.jpg)
+![Screenshot 3](server/img3.jpg)
 
-![Screenshot 4](img4.jpg)
+![Screenshot 4](server/img4.jpg)
 
-![Screenshot 5](img5.jpg)
-
+![Screenshot 5](server/img5.jpg)
 ## 8. AI Development Experience – Code0
 
 Code0, a VS Code AI development extension, was used as a development assistant during the project.
